@@ -14,7 +14,7 @@ A collection of standalone microcontroller sketches for rover drive, arm actuati
 
 ## Mini-projects
 
-- [Five-sensor line follower](mini-projects/line-follower): original analog IR sensor and PWM steering sketch, plus a new sensor-test utility and a compact reference implementation.
+- [Five-sensor line follower](https://github.com/Pranav-710/esp32-line-follower): original analog IR sensor and PWM steering sketch, plus a new sensor-test utility and a compact reference implementation.
 
 ## Architecture
 
