@@ -12,6 +12,10 @@ A collection of standalone microcontroller sketches for rover drive, arm actuati
 | IMU and heading | [bno085microros.ino](arduino%20codes/bno085microros.ino), [bnomicroros.ino](arduino%20codes/bnomicroros.ino), [bnocompass.ino](arduino%20codes/bnocompass.ino), [compass.ino](arduino%20codes/compass.ino) |
 | Calibration | [imucal.ino](arduino%20codes/imucal.ino), [motioncal.ino](arduino%20codes/motioncal.ino) |
 
+## Mini-projects
+
+- [Five-sensor line follower](mini-projects/line-follower): original analog IR sensor and PWM steering sketch, plus a new sensor-test utility and a compact reference implementation.
+
 ## Architecture
 
 ```mermaid
